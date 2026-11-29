@@ -17,11 +17,11 @@ Both:
 
 ## 📋 Cheat Lists
 
-> Last updated: **2026-11-29 17:00 UTC**
+> Last updated: **2026-11-29 19:00 UTC**
 > 📄 [View full list on GitHub Pages](https://rdx-sci01.github.io/HEN-PPSA-Cheats)
 
 <details>
-<summary><strong>MC4 Cheats</strong> — 363 entries</summary>
+<summary><strong>MC4 Cheats</strong> — 365 entries</summary>
 
 | File | Game |
 |------|------|
@@ -38,6 +38,7 @@ Both:
 | `PPSA01342_01.005.000_51987a47.mc4` | Demon's Souls |
 | `PPSA01342_01.007.000_c801bb17.mc4` | Demon's Souls |
 | `PPSA01390_01.000.000_825b3b94.mc4` | Dragon Age: The Veilguard Deluxe Edition |
+| `PPSA01390_01.000.006_0110e8f1.mc4` | Dragon Age: The Veilguard Deluxe Edition |
 | `PPSA01442_01.002.000_9f8181cc.mc4` | Devil May Cry 5: Special Edition |
 | `PPSA01442_01.003.000_bccb0e6e.mc4` | Devil May Cry 5: Special Edition |
 | `PPSA01443_01.002.000_15ebc31f.mc4` | Devil May Cry 5: Special Edition |
@@ -165,6 +166,7 @@ Both:
 | `PPSA05621_01.001.000_702bb09f.mc4` | Wanted: Dead |
 | `PPSA05622_01.001.000_4147eab4.mc4` | Wanted: Dead |
 | `PPSA05721_01.000.005_f7992352.mc4` | Wytchwood |
+| `PPSA05881_01.002.001_42be5931.mc4` | The DioField Chronicle |
 | `PPSA05916_01.001.000_637739cc.mc4` | BloodRayne: ReVamped |
 | `PPSA05975_01.001.000_d394e452.mc4` | BloodRayne 2: ReVamped |
 | `PPSA06215_01.007.000_f6d3b843.mc4` | Outward: Definitive Edition |
@@ -457,7 +459,7 @@ Both:
 </details>
 
 <details>
-<summary><strong>JSON Cheats</strong> — 265 entries</summary>
+<summary><strong>JSON Cheats</strong> — 266 entries</summary>
 
 | File | Game |
 |------|------|
@@ -725,6 +727,7 @@ Both:
 | `PPSA38474_01.002.000_b4c08fe2.json` | Samson - A Tyndalston Story |
 | `PPSA38500_01.002.001_390f5cb7.json` | Grand Theft Auto VI |
 | `PPSA38500_01.002.001_5726f32e.json` | Grand Theft Auto VI |
+| `PPSA38500_01.002.001_784251f4.json` | Grand Theft Auto VI |
 | `PPSA99025_01.000.000_40fd0ea7.json` | The Legend of Zelda: Ocarina of Time |
 
 </details>

@@ -17,15 +17,16 @@ Both:
 
 ## 📋 Cheat Lists
 
-> Last updated: **2026-11-29 19:00 UTC**
+> Last updated: **2026-11-29 19:41 UTC**
 > 📄 [View full list on GitHub Pages](https://rdx-sci01.github.io/HEN-PPSA-Cheats)
 
 <details>
-<summary><strong>MC4 Cheats</strong> — 365 entries</summary>
+<summary><strong>MC4 Cheats</strong> — 366 entries</summary>
 
 | File | Game |
 |------|------|
 | `PPSA01284_03.000.004_df4768e9.mc4` | Returnal |
+| `PPSA01284_03.000.005_a6e37484.mc4` | Returnal |
 | `PPSA01285_03.000.004_4c14e9ba.mc4` | Returnal |
 | `PPSA01285_03.000.004_b6b4c5d5.mc4` | Returnal |
 | `PPSA01285_03.000.004_eac155d9.mc4` | Returnal |
@@ -394,10 +395,11 @@ Both:
 </details>
 
 <details>
-<summary><strong>SHN Cheats</strong> — 57 entries</summary>
+<summary><strong>SHN Cheats</strong> — 58 entries</summary>
 
 | File | Game |
 |------|------|
+| `PPSA01284_03.000.005_0c563977.shn` | Returnal |
 | `PPSA01341_01.004.000_1a203904.shn` | Demon's Souls |
 | `PPSA01341_01.004.000_44dbb319.shn` | Demon's Souls |
 | `PPSA01341_01.007.000_a0e88510.shn` | Demon's Souls |
@@ -459,10 +461,11 @@ Both:
 </details>
 
 <details>
-<summary><strong>JSON Cheats</strong> — 266 entries</summary>
+<summary><strong>JSON Cheats</strong> — 267 entries</summary>
 
 | File | Game |
 |------|------|
+| `PPSA01284_03.000.005_c25bb643.json` | Returnal |
 | `PPSA01417_01.013.002_9f37ad8d.json` | Marvel's Spider-Man: Miles Morales |
 | `PPSA01460_01.015.001_4eed96b4.json` | Marvel's Spider-Man: Miles Morales |
 | `PPSA01461_01.013.002_cb0752c3.json` | Marvel's Spider-Man: Miles Morales |

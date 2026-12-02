@@ -17,11 +17,11 @@ Both:
 
 ## 📋 Cheat Lists
 
-> Last updated: **2026-12-02 13:00 UTC**
+> Last updated: **2026-12-02 15:00 UTC**
 > 📄 [View full list on GitHub Pages](https://rdx-sci01.github.io/HEN-PPSA-Cheats)
 
 <details>
-<summary><strong>MC4 Cheats</strong> — 366 entries</summary>
+<summary><strong>MC4 Cheats</strong> — 367 entries</summary>
 
 | File | Game |
 |------|------|
@@ -40,6 +40,7 @@ Both:
 | `PPSA01342_01.007.000_c801bb17.mc4` | Demon's Souls |
 | `PPSA01390_01.000.000_825b3b94.mc4` | Dragon Age: The Veilguard Deluxe Edition |
 | `PPSA01390_01.000.006_0110e8f1.mc4` | Dragon Age: The Veilguard Deluxe Edition |
+| `PPSA01390_01.000.006_6b1c3083.mc4` | Dragon Age: The Veilguard Deluxe Edition |
 | `PPSA01442_01.002.000_9f8181cc.mc4` | Devil May Cry 5: Special Edition |
 | `PPSA01442_01.003.000_bccb0e6e.mc4` | Devil May Cry 5: Special Edition |
 | `PPSA01443_01.002.000_15ebc31f.mc4` | Devil May Cry 5: Special Edition |
@@ -395,7 +396,7 @@ Both:
 </details>
 
 <details>
-<summary><strong>SHN Cheats</strong> — 58 entries</summary>
+<summary><strong>SHN Cheats</strong> — 59 entries</summary>
 
 | File | Game |
 |------|------|
@@ -450,6 +451,7 @@ Both:
 | `PPSA10261_01.000.000_e116e044.shn` | Lies of P |
 | `PPSA14033_01.000.000_d2736ada.shn` | Everspace 2 Stellar Edition |
 | `PPSA15210_01.000.000_6f0de245.shn` | Dragon Ball: Sparking! ZERO |
+| `PPSA16901_01.001.000_libkernel.sprx_c2675446.shn` | Tomb Raider I-III Remastered Starring Lara Croft |
 | `PPSA21564_01.007.000_5c4314af.shn` | Astro Bot |
 | `PPSA23226_01.000.010_57adafe8.shn` | Black Myth: Wukong |
 | `PPSA23226_01.000.021_ceaf9167.shn` | Black Myth: Wukong |
@@ -461,7 +463,7 @@ Both:
 </details>
 
 <details>
-<summary><strong>JSON Cheats</strong> — 267 entries</summary>
+<summary><strong>JSON Cheats</strong> — 269 entries</summary>
 
 | File | Game |
 |------|------|
@@ -620,6 +622,7 @@ Both:
 | `PPSA20289_02.000.000_65840994.json` | Kong: Survivor Instinct |
 | `PPSA20298_01.040.000_012f9aea.json` | Shadow Labyrinth |
 | `PPSA20397_01.019.076_a21c9a4b.json` | Assassin's Creed Shadows |
+| `PPSA20397_01.023.086_03047c55.json` | Assassin's Creed Shadows |
 | `PPSA20515_01.005.004_16d1b487.json` | Enotria: The Last Song |
 | `PPSA20515_01.005.004_afee962a.json` | Enotria: The Last Song |
 | `PPSA20548_01.003.001_c1b79517.json` | Eriksholm: The Stolen Dream |
@@ -717,6 +720,7 @@ Both:
 | `PPSA34299_01.006.000_2a646f3e.json` | WWE 2K26 |
 | `PPSA34299_01.006.000_c7bdfa13.json` | WWE 2K26 |
 | `PPSA34474_02.002.000_56b48f2e.json` | eBaseball: PRO Spirit 2026 |
+| `PPSA34501_01.008.000_b0232bd6.json` | Call of Duty: Black Ops |
 | `PPSA34547_01.300.300_6cabe5fe.json` | Control Resonant |
 | `PPSA34577_01.002.001_6d3e647b.json` | Majogami |
 | `PPSA34823_01.000.001_669c9085.json` | New Super Lucky's Tale |

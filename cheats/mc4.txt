@@ -13,6 +13,7 @@ PPSA01342_01.005.000_51987a47.mc4=Demon's Souls
 PPSA01342_01.007.000_c801bb17.mc4=Demon's Souls
 PPSA01390_01.000.000_825b3b94.mc4=Dragon Age: The Veilguard Deluxe Edition
 PPSA01390_01.000.006_0110e8f1.mc4=Dragon Age: The Veilguard Deluxe Edition
+PPSA01390_01.000.006_6b1c3083.mc4=Dragon Age: The Veilguard Deluxe Edition
 PPSA01442_01.002.000_9f8181cc.mc4=Devil May Cry 5: Special Edition
 PPSA01442_01.003.000_bccb0e6e.mc4=Devil May Cry 5: Special Edition
 PPSA01443_01.002.000_15ebc31f.mc4=Devil May Cry 5: Special Edition

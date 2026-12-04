@@ -17,7 +17,7 @@ Both:
 
 ## 📋 Cheat Lists
 
-> Last updated: **2026-12-03 23:00 UTC**
+> Last updated: **2026-12-04 01:01 UTC**
 > 📄 [View full list on GitHub Pages](https://rdx-sci01.github.io/HEN-PPSA-Cheats)
 
 <details>
@@ -463,7 +463,7 @@ Both:
 </details>
 
 <details>
-<summary><strong>JSON Cheats</strong> — 269 entries</summary>
+<summary><strong>JSON Cheats</strong> — 274 entries</summary>
 
 | File | Game |
 |------|------|
@@ -473,6 +473,7 @@ Both:
 | `PPSA01461_01.013.002_cb0752c3.json` | Marvel's Spider-Man: Miles Morales |
 | `PPSA01474_01.005.003_8eaa1ec5.json` | Ratchet & Clank: Rift Apart |
 | `PPSA01507_04.004.000_c329b52f.json` | Immortals Fenyx Rising |
+| `PPSA01521_01.030.000_6e73c6ec.json` | Horizon Forbidden West |
 | `PPSA01528_01.015.000_9493cf17.json` | Overcooked! All You Can Eat |
 | `PPSA01628_01.026.000_0842825b.json` | Call of Duty: Black Ops Cold War |
 | `PPSA01685_01.031.000_000b08c6.json` | Sniper Elite 5 |
@@ -516,6 +517,7 @@ Both:
 | `PPSA04243_01.000.000_8b762363.json` | Breathedge |
 | `PPSA04294_01.000.000_1c781cd3.json` | Enter Digiton: Heart of Corruption |
 | `PPSA04609_01.018.001_b6a89dc9.json` | Elden Ring |
+| `PPSA04609_01.018.001_d31c15c2.json` | Elden Ring |
 | `PPSA04914_01.000.000_f385ba5c.json` | Demoniaca: Everlasting Night |
 | `PPSA04921_01.000.009_f57fa160.json` | In Sound Mind |
 | `PPSA04930_01.048.000_783b0745.json` | SnowRunner |
@@ -537,8 +539,10 @@ Both:
 | `PPSA07020_01.000.002_97518f4e.json` | Serious Sam: Siberian Mayhem |
 | `PPSA07148_01.006.000_e0e1bd51.json` | The Outer Worlds: Spacer's Choice Edition |
 | `PPSA07247_01.007.000_9cce9c0c.json` | Warhammer 40,000: Boltgun |
+| `PPSA07412_01.590.000_b44d8814.json` | Resident Evil 4 |
 | `PPSA07570_01.010.001_cb563132.json` | Mortal Kombat 1 |
 | `PPSA07587_01.013.000_e982e745.json` | Sea of Stars |
+| `PPSA07642_02.002.000_aaaedc4c.json` | The Last of Us: Part I |
 | `PPSA08045_01.004.000_a8e14df3.json` | The Knight Witch |
 | `PPSA08102_01.000.000_1f5c7b53.json` | Outer Wilds |
 | `PPSA08135_01.000.008_1249fa66.json` | Alone in the Dark |
@@ -734,6 +738,7 @@ Both:
 | `PPSA38474_01.002.000_b4c08fe2.json` | Samson - A Tyndalston Story |
 | `PPSA38500_01.002.001_390f5cb7.json` | Grand Theft Auto VI |
 | `PPSA38500_01.002.001_5726f32e.json` | Grand Theft Auto VI |
+| `PPSA38500_01.002.001_757cd596.json` | Grand Theft Auto VI |
 | `PPSA38500_01.002.001_784251f4.json` | Grand Theft Auto VI |
 | `PPSA99025_01.000.000_40fd0ea7.json` | The Legend of Zelda: Ocarina of Time |
 

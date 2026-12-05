@@ -17,7 +17,7 @@ Both:
 
 ## 📋 Cheat Lists
 
-> Last updated: **2026-12-04 23:00 UTC**
+> Last updated: **2026-12-05 01:00 UTC**
 > 📄 [View full list on GitHub Pages](https://rdx-sci01.github.io/HEN-PPSA-Cheats)
 
 <details>
@@ -396,7 +396,7 @@ Both:
 </details>
 
 <details>
-<summary><strong>SHN Cheats</strong> — 59 entries</summary>
+<summary><strong>SHN Cheats</strong> — 60 entries</summary>
 
 | File | Game |
 |------|------|
@@ -415,6 +415,7 @@ Both:
 | `PPSA01861_01.000.010_e2eb33be.shn` | Maneater |
 | `PPSA01870_01.000.013_04a93312.shn` | Far Cry 6 |
 | `PPSA01925_01.000.003_514cc576.shn` | Alan Wake Remastered |
+| `PPSA02433_01.000.002_88e0427c.shn` | Crash Bandicoot 4: It's About Time Digital Purchase Pack |
 | `PPSA02433_01.000.002_a26a72b6.shn` | Crash Bandicoot 4: It's About Time Digital Purchase Pack |
 | `PPSA02629_02.000.000_48b2aa6d.shn` | Trek to Yomi |
 | `PPSA02745_01.000.004_89923d0b.shn` | Tales of Arise |
@@ -463,7 +464,7 @@ Both:
 </details>
 
 <details>
-<summary><strong>JSON Cheats</strong> — 274 entries</summary>
+<summary><strong>JSON Cheats</strong> — 275 entries</summary>
 
 | File | Game |
 |------|------|
@@ -685,6 +686,7 @@ Both:
 | `PPSA28050_01.002.000_e789cb64.json` | Stupid Never Dies |
 | `PPSA28058_01.005.000_13e600a7.json` | Finding Frankie |
 | `PPSA28155_01.006.000_4fd77145.json` | The Rogue Prince of Persia |
+| `PPSA28183_01.006.038_004ccec4.json` | Assassin's Creed Black Flag Resynced |
 | `PPSA28183_01.006.038_dc22d4f2.json` | Assassin's Creed Black Flag Resynced |
 | `PPSA28238_03.000.000_e22870bc.json` | Scott Pilgrim EX |
 | `PPSA28311_01.002.000_bfd90baf.json` | Absolum |

@@ -216,6 +216,7 @@ PPSA28010_01.004.000_c1d1da2e.json=Dead of Darkness
 PPSA28050_01.002.000_e789cb64.json=Stupid Never Dies
 PPSA28058_01.005.000_13e600a7.json=Finding Frankie
 PPSA28155_01.006.000_4fd77145.json=The Rogue Prince of Persia
+PPSA28183_01.006.038_004ccec4.json=Assassin's Creed Black Flag Resynced
 PPSA28183_01.006.038_dc22d4f2.json=Assassin's Creed Black Flag Resynced
 PPSA28238_03.000.000_e22870bc.json=Scott Pilgrim EX
 PPSA28311_01.002.000_bfd90baf.json=Absolum

@@ -17,7 +17,7 @@ Both:
 
 ## 📋 Cheat Lists
 
-> Last updated: **2026-12-06 21:00 UTC**
+> Last updated: **2026-12-06 23:00 UTC**
 > 📄 [View full list on GitHub Pages](https://rdx-sci01.github.io/HEN-PPSA-Cheats)
 
 <details>
@@ -464,7 +464,7 @@ Both:
 </details>
 
 <details>
-<summary><strong>JSON Cheats</strong> — 275 entries</summary>
+<summary><strong>JSON Cheats</strong> — 276 entries</summary>
 
 | File | Game |
 |------|------|
@@ -591,6 +591,7 @@ Both:
 | `PPSA15552_01.005.000_47074f2e.json` | Dead Cells |
 | `PPSA15554_01.007.000_b57f113c.json` | Dead Cells |
 | `PPSA15645_01.003.000_98645e5d.json` | Castlevania Dominus Collection |
+| `PPSA15656_01.000.000_423ac28f.json` | Disney Epic Mickey: Rebrushed |
 | `PPSA15687_01.005.000_e648e093.json` | Death or Treat |
 | `PPSA15753_01.000.003_f95673ce.json` | Nightmare Reaper |
 | `PPSA16019_01.000.000_f7083251.json` | Double Dragon Gaiden: Rise of the Dragons |

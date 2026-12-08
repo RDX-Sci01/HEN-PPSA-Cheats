@@ -17,7 +17,7 @@ Both:
 
 ## 📋 Cheat Lists
 
-> Last updated: **2026-12-08 21:00 UTC**
+> Last updated: **2026-12-08 22:48 UTC**
 > 📄 [View full list on GitHub Pages](https://rdx-sci01.github.io/HEN-PPSA-Cheats)
 
 <details>
@@ -396,7 +396,7 @@ Both:
 </details>
 
 <details>
-<summary><strong>SHN Cheats</strong> — 60 entries</summary>
+<summary><strong>SHN Cheats</strong> — 61 entries</summary>
 
 | File | Game |
 |------|------|
@@ -453,6 +453,7 @@ Both:
 | `PPSA14033_01.000.000_d2736ada.shn` | Everspace 2 Stellar Edition |
 | `PPSA15210_01.000.000_6f0de245.shn` | Dragon Ball: Sparking! ZERO |
 | `PPSA16901_01.001.000_libkernel.sprx_c2675446.shn` | Tomb Raider I-III Remastered Starring Lara Croft |
+| `PPSA18216_01.301.000_mgspw.elf_642a9e52.shn` | Metal Gear Solid: Peace Walker - Master Collection Version |
 | `PPSA21564_01.007.000_5c4314af.shn` | Astro Bot |
 | `PPSA23226_01.000.010_57adafe8.shn` | Black Myth: Wukong |
 | `PPSA23226_01.000.021_ceaf9167.shn` | Black Myth: Wukong |

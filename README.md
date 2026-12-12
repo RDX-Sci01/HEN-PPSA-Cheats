@@ -17,11 +17,11 @@ Both:
 
 ## 📋 Cheat Lists
 
-> Last updated: **2026-12-12 19:00 UTC**
+> Last updated: **2026-12-12 21:00 UTC**
 > 📄 [View full list on GitHub Pages](https://rdx-sci01.github.io/HEN-PPSA-Cheats)
 
 <details>
-<summary><strong>MC4 Cheats</strong> — 367 entries</summary>
+<summary><strong>MC4 Cheats</strong> — 368 entries</summary>
 
 | File | Game |
 |------|------|
@@ -368,6 +368,7 @@ Both:
 | `PPSA28329_01.005.000_a78ab578.mc4` | RoboCop: Rogue City - Unfinished Business |
 | `PPSA28336_01.009.000_96722398.mc4` | S.T.A.L.K.E.R. 2: Heart of Chornobyl |
 | `PPSA28336_01.009.000_a4460541.mc4` | S.T.A.L.K.E.R. 2: Heart of Chornobyl |
+| `PPSA28336_01.022.000_4ee855fd.mc4` | S.T.A.L.K.E.R. 2: Heart of Chornobyl |
 | `PPSA29343_01.000.000_85ba81ac.mc4` | Beast of Reincarnation Digital Deluxe Edition |
 | `PPSA30094_01.100.100_2c949d18.mc4` | High on Life 2 |
 | `PPSA30223_01.015.000_727c7988.mc4` | Yakuza Kiwami 3 & Dark Ties |

@@ -17,7 +17,7 @@ Both:
 
 ## 📋 Cheat Lists
 
-> Last updated: **2026-12-12 01:00 UTC**
+> Last updated: **2026-12-12 03:00 UTC**
 > 📄 [View full list on GitHub Pages](https://rdx-sci01.github.io/HEN-PPSA-Cheats)
 
 <details>
@@ -396,7 +396,7 @@ Both:
 </details>
 
 <details>
-<summary><strong>SHN Cheats</strong> — 61 entries</summary>
+<summary><strong>SHN Cheats</strong> — 62 entries</summary>
 
 | File | Game |
 |------|------|
@@ -452,6 +452,7 @@ Both:
 | `PPSA10261_01.000.000_e116e044.shn` | Lies of P |
 | `PPSA14033_01.000.000_d2736ada.shn` | Everspace 2 Stellar Edition |
 | `PPSA15210_01.000.000_6f0de245.shn` | Dragon Ball: Sparking! ZERO |
+| `PPSA16608_01.000.013_054eb873.shn` | Frostpunk 2 |
 | `PPSA16901_01.001.000_libkernel.sprx_c2675446.shn` | Tomb Raider I-III Remastered Starring Lara Croft |
 | `PPSA18216_01.301.000_mgspw.elf_642a9e52.shn` | Metal Gear Solid: Peace Walker - Master Collection Version |
 | `PPSA21564_01.007.000_5c4314af.shn` | Astro Bot |
@@ -465,7 +466,7 @@ Both:
 </details>
 
 <details>
-<summary><strong>JSON Cheats</strong> — 276 entries</summary>
+<summary><strong>JSON Cheats</strong> — 278 entries</summary>
 
 | File | Game |
 |------|------|
@@ -577,6 +578,7 @@ Both:
 | `PPSA11386_01.018.001_6af037d6.json` | 007 First Light |
 | `PPSA11541_01.002.000_8e654525.json` | Story of Seasons: A Wonderful Life |
 | `PPSA13579_01.007.000_48948dd4.json` | Blasphemous 2 |
+| `PPSA13579_01.007.000_8a63dde9.json` | Blasphemous 2 |
 | `PPSA14196_01.000.000_62c9d190.json` | Sker Ritual |
 | `PPSA14275_01.001.004_5d87735b.json` | Trine 5: A Clockwork Conspiracy |
 | `PPSA14363_03.000.000_b3e4adda.json` | Metal Gear Solid - Master Collection Version |
@@ -719,6 +721,7 @@ Both:
 | `PPSA32393_01.002.002_fda5b998.json` | Total Chaos |
 | `PPSA32559_02.000.005_f5d8113c.json` | Abyssus |
 | `PPSA32793_01.000.000_2b8ec323.json` | Valor Mortis |
+| `PPSA32904_01.007.000_2798519b.json` | Madden NFL 27 |
 | `PPSA33286_02.003.000_5a5e3903.json` | Silent Hill: Townfall |
 | `PPSA33286_02.003.000_a80ee68a.json` | Silent Hill: Townfall |
 | `PPSA33286_02.003.000_bbe264f8.json` | Silent Hill: Townfall |

@@ -17,7 +17,7 @@ Both:
 
 ## 📋 Cheat Lists
 
-> Last updated: **2026-12-13 01:00 UTC**
+> Last updated: **2026-12-13 03:00 UTC**
 > 📄 [View full list on GitHub Pages](https://rdx-sci01.github.io/HEN-PPSA-Cheats)
 
 <details>
@@ -467,7 +467,7 @@ Both:
 </details>
 
 <details>
-<summary><strong>JSON Cheats</strong> — 278 entries</summary>
+<summary><strong>JSON Cheats</strong> — 279 entries</summary>
 
 | File | Game |
 |------|------|
@@ -728,6 +728,7 @@ Both:
 | `PPSA33286_02.003.000_bbe264f8.json` | Silent Hill: Townfall |
 | `PPSA33965_01.000.007_6ea9b2b2.json` | Moss: The Forgotten Relic |
 | `PPSA34008_01.000.010_0d63ca33.json` | Mortal Shell II |
+| `PPSA34056_01.000.000_9a52bbbe.json` | Rayman Legends Retold |
 | `PPSA34114_01.000.005_9d653fd2.json` | RuneScape: Dragonwilds |
 | `PPSA34299_01.006.000_2a646f3e.json` | WWE 2K26 |
 | `PPSA34299_01.006.000_c7bdfa13.json` | WWE 2K26 |

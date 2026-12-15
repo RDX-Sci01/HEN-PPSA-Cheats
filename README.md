@@ -17,11 +17,11 @@ Both:
 
 ## 📋 Cheat Lists
 
-> Last updated: **2026-12-15 21:00 UTC**
+> Last updated: **2026-12-15 23:00 UTC**
 > 📄 [View full list on GitHub Pages](https://rdx-sci01.github.io/HEN-PPSA-Cheats)
 
 <details>
-<summary><strong>MC4 Cheats</strong> — 368 entries</summary>
+<summary><strong>MC4 Cheats</strong> — 369 entries</summary>
 
 | File | Game |
 |------|------|
@@ -217,6 +217,7 @@ Both:
 | `PPSA08332_05.005.000_8db84e46.mc4` | God of War: Ragnarok |
 | `PPSA08332_05.005.000_b10b637b.mc4` | God of War: Ragnarok |
 | `PPSA08427_02.006.000_5f93acc7.mc4` | Killing Floor 3 |
+| `PPSA08586_01.006.000_3364d308.mc4` | Dragon Ball: Xenoverse 2 |
 | `PPSA08587_01.004.002_73f8bb01.mc4` | Dragon Ball: Xenoverse 2 |
 | `PPSA08709_01.000.000_c8604f30.mc4` | Silent Hill 2 |
 | `PPSA08709_01.006.000_31c93c0e.mc4` | Silent Hill 2 |

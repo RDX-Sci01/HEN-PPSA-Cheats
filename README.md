@@ -17,7 +17,7 @@ Both:
 
 ## 📋 Cheat Lists
 
-> Last updated: **2026-12-16 17:00 UTC**
+> Last updated: **2026-12-16 19:00 UTC**
 > 📄 [View full list on GitHub Pages](https://rdx-sci01.github.io/HEN-PPSA-Cheats)
 
 <details>
@@ -468,7 +468,7 @@ Both:
 </details>
 
 <details>
-<summary><strong>JSON Cheats</strong> — 280 entries</summary>
+<summary><strong>JSON Cheats</strong> — 281 entries</summary>
 
 | File | Game |
 |------|------|
@@ -719,6 +719,7 @@ Both:
 | `PPSA30896_01.000.004_6fe3a06d.json` | Death Howl |
 | `PPSA31544_01.000.001_4cb3c59b.json` | Final Fantasy Resonance |
 | `PPSA31872_01.301.000_a0455cea.json` | Ball X Pit |
+| `PPSA31878_01.007.000_f0c3efc4.json` | Legacy of Kain: Defiance Remastered |
 | `PPSA32193_01.100.000_e26375d7.json` | The Adventures of Elliot: The Millennium Tales |
 | `PPSA32393_01.002.002_fda5b998.json` | Total Chaos |
 | `PPSA32559_02.000.005_f5d8113c.json` | Abyssus |

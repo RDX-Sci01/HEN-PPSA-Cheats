@@ -17,11 +17,11 @@ Both:
 
 ## 📋 Cheat Lists
 
-> Last updated: **2026-12-17 17:26 UTC**
+> Last updated: **2026-12-17 19:00 UTC**
 > 📄 [View full list on GitHub Pages](https://rdx-sci01.github.io/HEN-PPSA-Cheats)
 
 <details>
-<summary><strong>MC4 Cheats</strong> — 369 entries</summary>
+<summary><strong>MC4 Cheats</strong> — 370 entries</summary>
 
 | File | Game |
 |------|------|
@@ -113,6 +113,7 @@ Both:
 | `PPSA03210_02.024.000_1b59981b.mc4` | Ghost of Tsushima |
 | `PPSA03351_01.029.000_476091ad.mc4` | The Callisto Protocol |
 | `PPSA03351_01.033.000_6e7a01f4.mc4` | The Callisto Protocol |
+| `PPSA03393_01.040.000_8433c596.mc4` | Aliens: Fireteam Elite |
 | `PPSA03393_01.040.000_f1f6513e.mc4` | Aliens: Fireteam Elite |
 | `PPSA03393_01.040.000_f9c8f8e8.mc4` | Aliens: Fireteam Elite |
 | `PPSA03396_01.000.000_b4a1e04b.mc4` | The Last of Us: Part I |
@@ -468,7 +469,7 @@ Both:
 </details>
 
 <details>
-<summary><strong>JSON Cheats</strong> — 282 entries</summary>
+<summary><strong>JSON Cheats</strong> — 283 entries</summary>
 
 | File | Game |
 |------|------|
@@ -740,6 +741,7 @@ Both:
 | `PPSA34501_01.008.000_b0232bd6.json` | Call of Duty: Black Ops |
 | `PPSA34547_01.300.300_6cabe5fe.json` | Control Resonant |
 | `PPSA34577_01.002.001_6d3e647b.json` | Majogami |
+| `PPSA34579_01.304.642_564ce5f9.json` | Phantom Blade Zero |
 | `PPSA34823_01.000.001_669c9085.json` | New Super Lucky's Tale |
 | `PPSA35245_01.000.000_33831902.json` | Godzilla: Destroy All Monsters Melee Remastered |
 | `PPSA35399_01.000.000_4e399f43.json` | Castlevania: Belmont's Curse |

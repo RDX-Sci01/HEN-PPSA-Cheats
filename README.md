@@ -17,7 +17,7 @@ Both:
 
 ## 📋 Cheat Lists
 
-> Last updated: **2026-12-16 23:00 UTC**
+> Last updated: **2026-12-17 01:00 UTC**
 > 📄 [View full list on GitHub Pages](https://rdx-sci01.github.io/HEN-PPSA-Cheats)
 
 <details>
@@ -468,7 +468,7 @@ Both:
 </details>
 
 <details>
-<summary><strong>JSON Cheats</strong> — 281 entries</summary>
+<summary><strong>JSON Cheats</strong> — 282 entries</summary>
 
 | File | Game |
 |------|------|
@@ -548,6 +548,7 @@ Both:
 | `PPSA07570_01.010.001_cb563132.json` | Mortal Kombat 1 |
 | `PPSA07587_01.013.000_e982e745.json` | Sea of Stars |
 | `PPSA07642_02.002.000_aaaedc4c.json` | The Last of Us: Part I |
+| `PPSA07817_01.000.002_04fe74c8.json` | Shadow Warrior 3: Definitive Edition |
 | `PPSA08045_01.004.000_a8e14df3.json` | The Knight Witch |
 | `PPSA08102_01.000.000_1f5c7b53.json` | Outer Wilds |
 | `PPSA08135_01.000.008_1249fa66.json` | Alone in the Dark |

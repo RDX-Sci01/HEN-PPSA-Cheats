@@ -17,7 +17,7 @@ Both:
 
 ## 📋 Cheat Lists
 
-> Last updated: **2026-12-17 23:00 UTC**
+> Last updated: **2026-12-18 01:00 UTC**
 > 📄 [View full list on GitHub Pages](https://rdx-sci01.github.io/HEN-PPSA-Cheats)
 
 <details>
@@ -469,7 +469,7 @@ Both:
 </details>
 
 <details>
-<summary><strong>JSON Cheats</strong> — 283 entries</summary>
+<summary><strong>JSON Cheats</strong> — 284 entries</summary>
 
 | File | Game |
 |------|------|
@@ -619,6 +619,7 @@ Both:
 | `PPSA17525_01.008.001_7ef90a0a.json` | Gears of War: Reloaded |
 | `PPSA17775_04.000.000_fea7f2e6.json` | Laika: Aged Through Blood |
 | `PPSA18054_01.000.003_58b7a458.json` | Star Wars Zero Company |
+| `PPSA18152_01.000.004_d32e1fc9.json` | Legacy of Kain Soul Reaver 1 & 2 Remastered |
 | `PPSA18189_01.000.004_104fcfe8.json` | Pac-Man World 2: Re-Pac |
 | `PPSA18194_01.004.003_mgs4.elf_3d871caa.json` | Metal Gear Solid 4: Guns of the Patriots - Master Collection Version |
 | `PPSA18471_01.005.000_b4043fa6.json` | Tales of Kenzera: ZAU |

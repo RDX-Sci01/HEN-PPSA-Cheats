@@ -17,7 +17,7 @@ Both:
 
 ## 📋 Cheat Lists
 
-> Last updated: **2026-12-20 01:00 UTC**
+> Last updated: **2026-12-20 02:50 UTC**
 > 📄 [View full list on GitHub Pages](https://rdx-sci01.github.io/HEN-PPSA-Cheats)
 
 <details>
@@ -469,7 +469,7 @@ Both:
 </details>
 
 <details>
-<summary><strong>JSON Cheats</strong> — 284 entries</summary>
+<summary><strong>JSON Cheats</strong> — 285 entries</summary>
 
 | File | Game |
 |------|------|
@@ -531,6 +531,7 @@ Both:
 | `PPSA05214_01.004.000_a8d8c517.json` | Thymesia |
 | `PPSA05344_04.001.000_de306fb7.json` | Park Beyond |
 | `PPSA05366_01.005.000_cd47e43c.json` | A Plague Tale: Requiem |
+| `PPSA05424_01.037.000_6aeb8b81.json` | World War Z: Aftermath |
 | `PPSA05721_01.000.005_5ecff51c.json` | Wytchwood |
 | `PPSA06081_01.000.000_e4079ddd.json` | Totally Accurate Battle Simulator |
 | `PPSA06094_01.092.000_c57779d8.json` | GigaBash |

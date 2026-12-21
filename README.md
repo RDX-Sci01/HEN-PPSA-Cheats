@@ -17,7 +17,7 @@ Both:
 
 ## 📋 Cheat Lists
 
-> Last updated: **2026-12-20 23:00 UTC**
+> Last updated: **2026-12-21 01:00 UTC**
 > 📄 [View full list on GitHub Pages](https://rdx-sci01.github.io/HEN-PPSA-Cheats)
 
 <details>
@@ -469,11 +469,12 @@ Both:
 </details>
 
 <details>
-<summary><strong>JSON Cheats</strong> — 285 entries</summary>
+<summary><strong>JSON Cheats</strong> — 287 entries</summary>
 
 | File | Game |
 |------|------|
 | `PPSA01284_03.000.005_c25bb643.json` | Returnal |
+| `PPSA01411_01.015.001_3eac5309.json` | Marvel's Spider-Man: Miles Morales |
 | `PPSA01417_01.013.002_9f37ad8d.json` | Marvel's Spider-Man: Miles Morales |
 | `PPSA01460_01.015.001_4eed96b4.json` | Marvel's Spider-Man: Miles Morales |
 | `PPSA01461_01.013.002_cb0752c3.json` | Marvel's Spider-Man: Miles Morales |
@@ -481,6 +482,7 @@ Both:
 | `PPSA01507_04.004.000_c329b52f.json` | Immortals Fenyx Rising |
 | `PPSA01521_01.030.000_6e73c6ec.json` | Horizon Forbidden West |
 | `PPSA01528_01.015.000_9493cf17.json` | Overcooked! All You Can Eat |
+| `PPSA01547_01.003.001_41f5ceab.json` | Grand Theft Auto VI |
 | `PPSA01628_01.026.000_0842825b.json` | Call of Duty: Black Ops Cold War |
 | `PPSA01685_01.031.000_000b08c6.json` | Sniper Elite 5 |
 | `PPSA01886_01.000.003_1d3509bc.json` | Evergate |

@@ -17,7 +17,7 @@ Both:
 
 ## 📋 Cheat Lists
 
-> Last updated: **2026-12-21 01:00 UTC**
+> Last updated: **2026-12-21 03:00 UTC**
 > 📄 [View full list on GitHub Pages](https://rdx-sci01.github.io/HEN-PPSA-Cheats)
 
 <details>
@@ -469,7 +469,7 @@ Both:
 </details>
 
 <details>
-<summary><strong>JSON Cheats</strong> — 287 entries</summary>
+<summary><strong>JSON Cheats</strong> — 288 entries</summary>
 
 | File | Game |
 |------|------|
@@ -484,6 +484,7 @@ Both:
 | `PPSA01528_01.015.000_9493cf17.json` | Overcooked! All You Can Eat |
 | `PPSA01547_01.003.001_41f5ceab.json` | Grand Theft Auto VI |
 | `PPSA01628_01.026.000_0842825b.json` | Call of Duty: Black Ops Cold War |
+| `PPSA01649_01.113.000_031a3609.json` | Call of Duty: Modern Warfare 4 |
 | `PPSA01685_01.031.000_000b08c6.json` | Sniper Elite 5 |
 | `PPSA01886_01.000.003_1d3509bc.json` | Evergate |
 | `PPSA01932_01.000.000_1b7ea281.json` | In Sound Mind |

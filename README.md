@@ -17,7 +17,7 @@ Both:
 
 ## 📋 Cheat Lists
 
-> Last updated: **2026-12-21 23:00 UTC**
+> Last updated: **2026-12-22 01:00 UTC**
 > 📄 [View full list on GitHub Pages](https://rdx-sci01.github.io/HEN-PPSA-Cheats)
 
 <details>
@@ -469,7 +469,7 @@ Both:
 </details>
 
 <details>
-<summary><strong>JSON Cheats</strong> — 288 entries</summary>
+<summary><strong>JSON Cheats</strong> — 290 entries</summary>
 
 | File | Game |
 |------|------|
@@ -689,6 +689,7 @@ Both:
 | `PPSA26358_01.000.000_a9444b18.json` | Lost Soul Aside™ |
 | `PPSA26528_01.000.028_c385a8fb.json` | Code Violet |
 | `PPSA26578_02.002.002_b964eb0f.json` | MOUSE: P.I. For Hire |
+| `PPSA26893_01.400.000_463a6a06.json` | SpongeBob SquarePants: Titans of the Tide |
 | `PPSA26917_01.006.002_49b4374f.json` | Mandragora: Whispers of the Witch Tree |
 | `PPSA27366_01.000.025_f40eea09.json` | AI Limit |
 | `PPSA27625_01.000.000_eea69831.json` | FANTASY LIFE i: The Girl Who Steals Time |
@@ -760,6 +761,7 @@ Both:
 | `PPSA38500_01.002.001_5726f32e.json` | Grand Theft Auto VI |
 | `PPSA38500_01.002.001_757cd596.json` | Grand Theft Auto VI |
 | `PPSA38500_01.002.001_784251f4.json` | Grand Theft Auto VI |
+| `PPSA93339_01.000.000_4d3f1b37.json` | The Legend of Zelda: Ocarina of Time |
 | `PPSA99025_01.000.000_40fd0ea7.json` | The Legend of Zelda: Ocarina of Time |
 
 </details>

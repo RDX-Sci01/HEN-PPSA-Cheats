@@ -17,7 +17,7 @@ Both:
 
 ## 📋 Cheat Lists
 
-> Last updated: **2026-12-23 11:00 UTC**
+> Last updated: **2026-12-23 13:00 UTC**
 > 📄 [View full list on GitHub Pages](https://rdx-sci01.github.io/HEN-PPSA-Cheats)
 
 <details>
@@ -469,7 +469,7 @@ Both:
 </details>
 
 <details>
-<summary><strong>JSON Cheats</strong> — 290 entries</summary>
+<summary><strong>JSON Cheats</strong> — 292 entries</summary>
 
 | File | Game |
 |------|------|
@@ -708,6 +708,8 @@ Both:
 | `PPSA28465_01.006.000_17975972.json` | Trails in the Sky 1st Chapter |
 | `PPSA28601_01.000.004_f321343c.json` | Steel Seed |
 | `PPSA28617_01.000.002_eb699477.json` | Spirit of the North 2 |
+| `PPSA28625_01.100.000_16942912.json` | Harvest Moon: Home Sweet Home Special Edition |
+| `PPSA28625_01.100.000_d5ec7ca7.json` | Harvest Moon: Home Sweet Home Special Edition |
 | `PPSA28824_01.000.015_af4c9529.json` | Valheim |
 | `PPSA28997_01.008.001_1c1c499e.json` | God of War Sons of Sparta |
 | `PPSA29043_01.000.000_e7292ef3.json` | Anger Foot |

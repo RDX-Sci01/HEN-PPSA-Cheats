@@ -17,7 +17,7 @@ Both:
 
 ## 📋 Cheat Lists
 
-> Last updated: **2026-12-24 21:00 UTC**
+> Last updated: **2026-12-24 23:00 UTC**
 > 📄 [View full list on GitHub Pages](https://rdx-sci01.github.io/HEN-PPSA-Cheats)
 
 <details>
@@ -469,7 +469,7 @@ Both:
 </details>
 
 <details>
-<summary><strong>JSON Cheats</strong> — 301 entries</summary>
+<summary><strong>JSON Cheats</strong> — 302 entries</summary>
 
 | File | Game |
 |------|------|
@@ -593,6 +593,7 @@ Both:
 | `PPSA11541_01.002.000_8e654525.json` | Story of Seasons: A Wonderful Life |
 | `PPSA13579_01.007.000_48948dd4.json` | Blasphemous 2 |
 | `PPSA13579_01.007.000_8a63dde9.json` | Blasphemous 2 |
+| `PPSA14002_01.800.905_5fb6cdb0.json` | Baldur's Gate 3 Deluxe Edition |
 | `PPSA14196_01.000.000_62c9d190.json` | Sker Ritual |
 | `PPSA14275_01.001.004_5d87735b.json` | Trine 5: A Clockwork Conspiracy |
 | `PPSA14363_03.000.000_b3e4adda.json` | Metal Gear Solid - Master Collection Version |

@@ -17,7 +17,7 @@ Both:
 
 ## 📋 Cheat Lists
 
-> Last updated: **2026-12-24 11:00 UTC**
+> Last updated: **2026-12-24 13:00 UTC**
 > 📄 [View full list on GitHub Pages](https://rdx-sci01.github.io/HEN-PPSA-Cheats)
 
 <details>
@@ -469,7 +469,7 @@ Both:
 </details>
 
 <details>
-<summary><strong>JSON Cheats</strong> — 295 entries</summary>
+<summary><strong>JSON Cheats</strong> — 301 entries</summary>
 
 | File | Game |
 |------|------|
@@ -551,6 +551,7 @@ Both:
 | `PPSA07148_01.006.000_e0e1bd51.json` | The Outer Worlds: Spacer's Choice Edition |
 | `PPSA07247_01.007.000_9cce9c0c.json` | Warhammer 40,000: Boltgun |
 | `PPSA07412_01.590.000_b44d8814.json` | Resident Evil 4 |
+| `PPSA07498_02.000.000_bd96c33d.json` | Asterix & Obelix XXL 3: The Crystal Menhir |
 | `PPSA07570_01.010.001_cb563132.json` | Mortal Kombat 1 |
 | `PPSA07587_01.013.000_e982e745.json` | Sea of Stars |
 | `PPSA07642_02.002.000_aaaedc4c.json` | The Last of Us: Part I |
@@ -560,10 +561,13 @@ Both:
 | `PPSA08135_01.000.008_1249fa66.json` | Alone in the Dark |
 | `PPSA08135_01.000.008_4bbed784.json` | Alone in the Dark |
 | `PPSA08162_01.001.000_3f95bbf9.json` | Asterix & Obelix XXL: Romastered |
+| `PPSA08164_01.001.000_5d6ae73e.json` | Asterix & Obelix XXL 2 |
 | `PPSA08237_01.000.000_941a43ed.json` | Immortals of Aveum |
 | `PPSA08394_01.000.009_9671e630.json` | R-Type Final 3 Evolved |
 | `PPSA08427_02.006.000_00c61d17.json` | Killing Floor 3 |
+| `PPSA08448_01.002.000_87b845ab.json` | Asterix & Obelix XXXL: The Ram From Hibernia |
 | `PPSA08546_01.000.000_387dea7a.json` | Flashback 2 Limited Edition |
+| `PPSA08576_01.000.000_c4be1460.json` | Asterix & Obelix: Slap Them All! |
 | `PPSA08666_01.080.000_0693d5ee.json` | Final Fantasy VII Rebirth |
 | `PPSA08710_01.005.000_34af20bf.json` | Silent Hill 2 |
 | `PPSA08755_01.035.000_e659d924.json` | Pinball FX |
@@ -613,7 +617,9 @@ Both:
 | `PPSA16096_01.003.000_7d310ab7.json` | Visions of Mana |
 | `PPSA16280_01.380.000_de521f91.json` | Ultros |
 | `PPSA16626_01.014.000_33b404f6.json` | Achilles: Legends Untold |
+| `PPSA16709_01.000.000_65a5e13e.json` | Asterix & Obelix: Heroes |
 | `PPSA16716_01.000.000_30ec5eb7.json` | The Smurfs 2: The Prisoner of the Green Stone |
+| `PPSA16746_01.000.004_62a2e5d2.json` | Asterix & Obelix: Slap Them All! 2 |
 | `PPSA16833_01.010.000_2d7ac8f2.json` | LEGO Batman: Legacy of the Dark Knight |
 | `PPSA17163_01.000.002_c2515caa.json` | Jets'n'Guns 2 |
 | `PPSA17168_01.004.000_97905f51.json` | Hi-Fi Rush |
@@ -723,8 +729,8 @@ Both:
 | `PPSA30138_01.000.001_5679fd9b.json` | Fast & Furious: Arcade Edition |
 | `PPSA30391_01.000.009_52607119.json` | Alien: Rogue Incursion Evolved Edition |
 | `PPSA30454_01.007.000_5c652206.json` | Achilles: Survivor |
-| `PPSA30490_01.000.000_55691327.json` | Asterix & Obelix - Mission Babylon |
-| `PPSA30490_01.000.000_ec29797b.json` | Asterix & Obelix - Mission Babylon |
+| `PPSA30490_01.000.000_55691327.json` | Asterix & Obelix: Mission Babylon |
+| `PPSA30490_01.000.000_ec29797b.json` | Asterix & Obelix: Mission Babylon |
 | `PPSA30552_01.100.000_4dcdb322.json` | A Game About Digging A Hole |
 | `PPSA30568_01.000.000_2c61e289.json` | Invincible VS |
 | `PPSA30630_01.018.000_aba4f9da.json` | MLB The Show 26 |

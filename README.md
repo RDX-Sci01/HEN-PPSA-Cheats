@@ -17,7 +17,7 @@ Both:
 
 ## 📋 Cheat Lists
 
-> Last updated: **2026-12-24 23:00 UTC**
+> Last updated: **2026-12-25 01:00 UTC**
 > 📄 [View full list on GitHub Pages](https://rdx-sci01.github.io/HEN-PPSA-Cheats)
 
 <details>
@@ -469,7 +469,7 @@ Both:
 </details>
 
 <details>
-<summary><strong>JSON Cheats</strong> — 302 entries</summary>
+<summary><strong>JSON Cheats</strong> — 304 entries</summary>
 
 | File | Game |
 |------|------|
@@ -503,6 +503,7 @@ Both:
 | `PPSA02530_01.200.000_8c12c9bf.json` | Pragmata |
 | `PPSA02721_01.000.000_7e43e7f3.json` | Neptunia ReVerse |
 | `PPSA02774_01.002.000_9b5a192c.json` | XIII |
+| `PPSA02787_01.000.004_06a8a4ad.json` | Monster Boy and the Cursed Kingdom |
 | `PPSA02801_01.000.003_a0ad9613.json` | New Joe & Mac: Caveman Ninja |
 | `PPSA02868_01.000.008_63e56283.json` | Mortal Shell: Enhanced Edition |
 | `PPSA03157_01.004.000_71975b72.json` | Exodemon |
@@ -537,6 +538,7 @@ Both:
 | `PPSA05366_01.005.000_cd47e43c.json` | A Plague Tale: Requiem |
 | `PPSA05424_01.037.000_6aeb8b81.json` | World War Z: Aftermath |
 | `PPSA05721_01.000.005_5ecff51c.json` | Wytchwood |
+| `PPSA06016_01.007.101_93cbdefa.json` | Helldivers 2 |
 | `PPSA06081_01.000.000_e4079ddd.json` | Totally Accurate Battle Simulator |
 | `PPSA06094_01.092.000_c57779d8.json` | GigaBash |
 | `PPSA06399_01.000.002_80ee24e6.json` | Pac-Man World Re-Pac |

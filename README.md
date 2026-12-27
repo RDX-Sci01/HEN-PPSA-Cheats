@@ -17,11 +17,11 @@ Both:
 
 ## 📋 Cheat Lists
 
-> Last updated: **2026-12-27 01:00 UTC**
+> Last updated: **2026-12-27 03:00 UTC**
 > 📄 [View full list on GitHub Pages](https://rdx-sci01.github.io/HEN-PPSA-Cheats)
 
 <details>
-<summary><strong>MC4 Cheats</strong> — 370 entries</summary>
+<summary><strong>MC4 Cheats</strong> — 372 entries</summary>
 
 | File | Game |
 |------|------|
@@ -61,6 +61,7 @@ Both:
 | `PPSA01576_01.020.000_56a2d7bd.mc4` | Avatar: Frontiers of Pandora |
 | `PPSA01593_01.000.010_92103c01.mc4` | Hogwarts Legacy |
 | `PPSA01593_01.000.010_e52bd46e.mc4` | Hogwarts Legacy |
+| `PPSA01593_01.000.013_235c3f3e.mc4` | Hogwarts Legacy |
 | `PPSA01670_01.405.000_d1e5406a.mc4` | Deathloop |
 | `PPSA01685_01.031.000_4bb4905f.mc4` | Sniper Elite 5 |
 | `PPSA01687_01.026.000_df7ac990.mc4` | Call of Duty: Vanguard |
@@ -256,6 +257,7 @@ Both:
 | `PPSA14251_01.006.000_0692674d.mc4` | Mafia: The Old Country |
 | `PPSA14251_01.006.000_75256403.mc4` | Mafia: The Old Country |
 | `PPSA14251_01.008.000_aa804b82.mc4` | Mafia: The Old Country |
+| `PPSA14251_01.011.000_f504658d.mc4` | Mafia: The Old Country |
 | `PPSA14299_01.006.000_a77b85ba.mc4` | Mafia: The Old Country |
 | `PPSA14299_01.011.000_45c27d30.mc4` | Mafia: The Old Country |
 | `PPSA15186_01.000.003_748c804b.mc4` | Vampire: The Masquerade - Bloodlines 2 |
@@ -399,7 +401,7 @@ Both:
 </details>
 
 <details>
-<summary><strong>SHN Cheats</strong> — 62 entries</summary>
+<summary><strong>SHN Cheats</strong> — 63 entries</summary>
 
 | File | Game |
 |------|------|
@@ -462,6 +464,7 @@ Both:
 | `PPSA23226_01.000.010_57adafe8.shn` | Black Myth: Wukong |
 | `PPSA23226_01.000.021_ceaf9167.shn` | Black Myth: Wukong |
 | `PPSA26358_01.000.000_0965c6f3.shn` | Lost Soul Aside™ |
+| `PPSA29920_01.000.000_abccfe26.shn` | Aliens: Fireteam Elite 2 |
 | `PPSA31246_01.200.000_82634b65.shn` | Resident Evil Requiem |
 | `PPSA34971_01.000.002_8b925cf6.shn` | Hollow Knight: Voidheart Edition |
 | `PPSA99078_01.004.000_d76a0e6a.shn` | Red Dead Redemption |

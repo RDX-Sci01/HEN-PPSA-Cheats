@@ -17,7 +17,7 @@ Both:
 
 ## 📋 Cheat Lists
 
-> Last updated: **2026-12-27 17:37 UTC**
+> Last updated: **2026-12-27 19:00 UTC**
 > 📄 [View full list on GitHub Pages](https://rdx-sci01.github.io/HEN-PPSA-Cheats)
 
 <details>
@@ -472,7 +472,7 @@ Both:
 </details>
 
 <details>
-<summary><strong>JSON Cheats</strong> — 304 entries</summary>
+<summary><strong>JSON Cheats</strong> — 306 entries</summary>
 
 | File | Game |
 |------|------|
@@ -692,6 +692,8 @@ Both:
 | `PPSA25009_01.008.000_775cdd45.json` | Blue Prince |
 | `PPSA25428_01.007.000_b08ca055.json` | Demon Slayer: Kimetsu no Yaiba: The Hinokami Chronicles 2 |
 | `PPSA25661_01.000.002_67f3e8fd.json` | Deliver At All Costs |
+| `PPSA25717_01.019.000_87314965.json` | End of Abyss |
+| `PPSA25717_01.019.000_a28f81df.json` | End of Abyss |
 | `PPSA25872_01.002.000_65e7730a.json` | Terminator 2D: No Fate |
 | `PPSA25872_01.002.000_f4d6da1d.json` | Terminator 2D: No Fate |
 | `PPSA26097_02.000.000_753c6b3e.json` | Yooka-Replaylee |

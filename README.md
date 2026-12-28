@@ -17,7 +17,7 @@ Both:
 
 ## 📋 Cheat Lists
 
-> Last updated: **2026-12-27 23:00 UTC**
+> Last updated: **2026-12-28 01:00 UTC**
 > 📄 [View full list on GitHub Pages](https://rdx-sci01.github.io/HEN-PPSA-Cheats)
 
 <details>
@@ -472,7 +472,7 @@ Both:
 </details>
 
 <details>
-<summary><strong>JSON Cheats</strong> — 306 entries</summary>
+<summary><strong>JSON Cheats</strong> — 308 entries</summary>
 
 | File | Game |
 |------|------|
@@ -525,6 +525,7 @@ Both:
 | `PPSA03846_01.000.006_0f777dcb.json` | Dead Space |
 | `PPSA03912_01.039.000_daaa6ad7.json` | Diablo II: Resurrected |
 | `PPSA03984_01.020.000_6a96cc5c.json` | Forspoken |
+| `PPSA04021_05.000.600_611a8d46.json` | The Witcher 3: Wild Hunt - Remastered |
 | `PPSA04132_01.060.000_9fc2e8fd.json` | Samurai Maiden |
 | `PPSA04181_01.000.002_926846f4.json` | Hoa |
 | `PPSA04203_01.000.019_b95aed4e.json` | Sid Meier's Civilization VII |
@@ -765,6 +766,7 @@ Both:
 | `PPSA34474_02.002.000_56b48f2e.json` | eBaseball: PRO Spirit 2026 |
 | `PPSA34501_01.008.000_b0232bd6.json` | Call of Duty: Black Ops |
 | `PPSA34547_01.300.300_6cabe5fe.json` | Control Resonant |
+| `PPSA34569_01.001.000_7451d247.json` | Rayman Origins: Enhanced Edition |
 | `PPSA34577_01.002.001_6d3e647b.json` | Majogami |
 | `PPSA34579_01.304.642_564ce5f9.json` | Phantom Blade Zero |
 | `PPSA34823_01.000.001_669c9085.json` | New Super Lucky's Tale |

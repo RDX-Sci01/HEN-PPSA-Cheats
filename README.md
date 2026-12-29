@@ -17,11 +17,11 @@ Both:
 
 ## 📋 Cheat Lists
 
-> Last updated: **2026-12-28 23:00 UTC**
+> Last updated: **2026-12-29 01:00 UTC**
 > 📄 [View full list on GitHub Pages](https://rdx-sci01.github.io/HEN-PPSA-Cheats)
 
 <details>
-<summary><strong>MC4 Cheats</strong> — 372 entries</summary>
+<summary><strong>MC4 Cheats</strong> — 374 entries</summary>
 
 | File | Game |
 |------|------|
@@ -387,6 +387,8 @@ Both:
 | `PPSA31246_01.200.000_f70deeb5.mc4` | Resident Evil Requiem |
 | `PPSA31246_01.310.000_6de1bbe8.mc4` | Resident Evil Requiem |
 | `PPSA31246_01.310.000_c56b0bc9.mc4` | Resident Evil Requiem |
+| `PPSA31246_01.310.001_6ad1ac7b.mc4` | Resident Evil Requiem |
+| `PPSA31246_01.310.001_a52dc58f.mc4` | Resident Evil Requiem |
 | `PPSA31246_02.013.000_d471e4d7.mc4` | Resident Evil Requiem |
 | `PPSA31327_01.015.000_817013bd.mc4` | Yakuza 0 Director's Cut |
 | `PPSA31665_01.000.003_6f627c92.mc4` | Neon Inferno |
@@ -472,11 +474,12 @@ Both:
 </details>
 
 <details>
-<summary><strong>JSON Cheats</strong> — 308 entries</summary>
+<summary><strong>JSON Cheats</strong> — 313 entries</summary>
 
 | File | Game |
 |------|------|
 | `PPSA01284_03.000.005_c25bb643.json` | Returnal |
+| `PPSA01288_01.014.000_72c53748.json` | Sackboy: A Big Adventure |
 | `PPSA01411_01.015.001_3eac5309.json` | Marvel's Spider-Man: Miles Morales |
 | `PPSA01417_01.013.002_9f37ad8d.json` | Marvel's Spider-Man: Miles Morales |
 | `PPSA01460_01.015.001_4eed96b4.json` | Marvel's Spider-Man: Miles Morales |
@@ -516,6 +519,7 @@ Both:
 | `PPSA03352_01.029.000_a17aee49.json` | The Callisto Protocol |
 | `PPSA03388_01.005.400_428f288e.json` | Atlas Fallen: Reign of Sand |
 | `PPSA03388_01.005.400_acef17e4.json` | Atlas Fallen: Reign of Sand |
+| `PPSA03388_01.005.400_dd972bfb.json` | Atlas Fallen: Reign of Sand |
 | `PPSA03397_01.001.000_74aa3162.json` | Ghostwire: Tokyo |
 | `PPSA03446_02.000.000_252b45c2.json` | Pumpkin Jack |
 | `PPSA03671_01.001.005_50d8b46b.json` | Marvel's Wolverine |
@@ -647,6 +651,7 @@ Both:
 | `PPSA18690_02.001.000_48308974.json` | Lost Ruins |
 | `PPSA18697_01.000.026_353c0d70.json` | The Bearer & The Last Flame |
 | `PPSA18986_01.002.000_4be13e6a.json` | The Legend of Heroes: Trails through Daybreak |
+| `PPSA19115_01.041.000_5d080671.json` | Dave The Diver |
 | `PPSA19268_01.000.000_3312ab7d.json` | Juicy Realm |
 | `PPSA19406_01.005.000_51869016.json` | Earth Defense Force: World Brothers 2 |
 | `PPSA19450_01.010.000_9052425f.json` | Planet of Lana |
@@ -714,6 +719,7 @@ Both:
 | `PPSA28000_01.005.000_5d81d490.json` | The Blood of Dawnwalker |
 | `PPSA28002_01.006.000_8681a31d.json` | Ninja Gaiden: Ragebound |
 | `PPSA28010_01.004.000_c1d1da2e.json` | Dead of Darkness |
+| `PPSA28038_17.661.003_b7fabf69.json` | Halo: Campaign Evolved |
 | `PPSA28050_01.002.000_e789cb64.json` | Stupid Never Dies |
 | `PPSA28058_01.005.000_13e600a7.json` | Finding Frankie |
 | `PPSA28155_01.006.000_4fd77145.json` | The Rogue Prince of Persia |
@@ -782,6 +788,7 @@ Both:
 | `PPSA38500_01.002.001_5726f32e.json` | Grand Theft Auto VI |
 | `PPSA38500_01.002.001_757cd596.json` | Grand Theft Auto VI |
 | `PPSA38500_01.002.001_784251f4.json` | Grand Theft Auto VI |
+| `PPSA38500_01.003.002_0ccf69a2.json` | Grand Theft Auto VI |
 | `PPSA93339_01.000.000_4d3f1b37.json` | The Legend of Zelda: Ocarina of Time |
 | `PPSA99025_01.000.000_40fd0ea7.json` | The Legend of Zelda: Ocarina of Time |
 

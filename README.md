@@ -17,7 +17,7 @@ Both:
 
 ## 📋 Cheat Lists
 
-> Last updated: **2026-12-30 13:00 UTC**
+> Last updated: **2026-12-30 15:00 UTC**
 > 📄 [View full list on GitHub Pages](https://rdx-sci01.github.io/HEN-PPSA-Cheats)
 
 <details>
@@ -474,7 +474,7 @@ Both:
 </details>
 
 <details>
-<summary><strong>JSON Cheats</strong> — 313 entries</summary>
+<summary><strong>JSON Cheats</strong> — 315 entries</summary>
 
 | File | Game |
 |------|------|
@@ -685,6 +685,7 @@ Both:
 | `PPSA22969_01.000.006_3aff4e66.json` | Echoes of Aincrad |
 | `PPSA23000_01.000.000_870b1407.json` | Double Dragon Revive |
 | `PPSA23226_01.000.010_61a841ea.json` | Black Myth: Wukong |
+| `PPSA23566_01.005.000_ca702f7d.json` | EA Sports UFC 6 |
 | `PPSA23767_01.000.008_89d0245e.json` | Bionic Bay |
 | `PPSA23885_01.000.000_6d656a04.json` | Little Big Adventure – Twinsen’s Quest |
 | `PPSA24152_01.000.000_5d92b0a4.json` | Potionomics: Masterwork Edition |
@@ -764,6 +765,7 @@ Both:
 | `PPSA33286_02.003.000_bbe264f8.json` | Silent Hill: Townfall |
 | `PPSA33965_01.000.007_6ea9b2b2.json` | Moss: The Forgotten Relic |
 | `PPSA34008_01.000.010_0d63ca33.json` | Mortal Shell II |
+| `PPSA34015_01.000.004_8497dc13.json` | EA Sports FC 27 |
 | `PPSA34056_01.000.000_9a52bbbe.json` | Rayman Legends Retold |
 | `PPSA34056_01.000.001_94480480.json` | Rayman Legends Retold |
 | `PPSA34114_01.000.005_9d653fd2.json` | RuneScape: Dragonwilds |

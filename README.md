@@ -17,11 +17,11 @@ Both:
 
 ## 📋 Cheat Lists
 
-> Last updated: **2026-12-31 17:00 UTC**
+> Last updated: **2026-12-31 19:00 UTC**
 > 📄 [View full list on GitHub Pages](https://rdx-sci01.github.io/HEN-PPSA-Cheats)
 
 <details>
-<summary><strong>MC4 Cheats</strong> — 374 entries</summary>
+<summary><strong>MC4 Cheats</strong> — 377 entries</summary>
 
 | File | Game |
 |------|------|
@@ -274,6 +274,7 @@ Both:
 | `PPSA15716_01.000.000_e1f12937.mc4` | Shin Megami Tensei V: Vengeance |
 | `PPSA15972_01.008.000_319a4ff7.mc4` | Dynasty Warriors: Origins |
 | `PPSA16387_01.038.000_06cfacd8.mc4` | Hitman: World of Assassination |
+| `PPSA16387_01.041.000_a91958e8.mc4` | Hitman: World of Assassination |
 | `PPSA16388_01.017.000_d700a3a3.mc4` | Hitman: World of Assassination |
 | `PPSA16566_01.010.000_41ede117.mc4` | Romancing SaGa 2: Revenge of the Seven |
 | `PPSA16960_01.000.000_12416b7b.mc4` | Richman 11 |
@@ -339,6 +340,8 @@ Both:
 | `PPSA25286_01.000.151_3acb680e.mc4` | Crimson Desert |
 | `PPSA25286_01.000.151_d336ebfa.mc4` | Crimson Desert |
 | `PPSA25286_01.000.568_200aaf9e.mc4` | Crimson Desert |
+| `PPSA25286_01.000.828_69eb1a7c.mc4` | Crimson Desert |
+| `PPSA25286_01.001.000_810ee55f.mc4` | Crimson Desert |
 | `PPSA25381_01.000.000_a473f626.mc4` | Elden Ring Nightreign |
 | `PPSA25468_01.007.000_158f4b79.mc4` | Atelier Yumia: The Alchemist of Memories & the Envisioned Land |
 | `PPSA25468_01.007.000_943ccb0a.mc4` | Atelier Yumia: The Alchemist of Memories & the Envisioned Land |
@@ -474,7 +477,7 @@ Both:
 </details>
 
 <details>
-<summary><strong>JSON Cheats</strong> — 318 entries</summary>
+<summary><strong>JSON Cheats</strong> — 319 entries</summary>
 
 | File | Game |
 |------|------|
@@ -731,6 +734,7 @@ Both:
 | `PPSA28183_01.006.038_dc22d4f2.json` | Assassin's Creed Black Flag Resynced |
 | `PPSA28238_03.000.000_e22870bc.json` | Scott Pilgrim EX |
 | `PPSA28311_01.002.000_bfd90baf.json` | Absolum |
+| `PPSA28416_01.003.001_0d8b3256.json` | Star Wars: Galactic Racer |
 | `PPSA28465_01.006.000_022c08f1.json` | Trails in the Sky 1st Chapter |
 | `PPSA28465_01.006.000_17975972.json` | Trails in the Sky 1st Chapter |
 | `PPSA28601_01.000.004_f321343c.json` | Steel Seed |

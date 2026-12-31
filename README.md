@@ -17,7 +17,7 @@ Both:
 
 ## 📋 Cheat Lists
 
-> Last updated: **2026-12-31 03:00 UTC**
+> Last updated: **2026-12-31 04:20 UTC**
 > 📄 [View full list on GitHub Pages](https://rdx-sci01.github.io/HEN-PPSA-Cheats)
 
 <details>
@@ -474,7 +474,7 @@ Both:
 </details>
 
 <details>
-<summary><strong>JSON Cheats</strong> — 315 entries</summary>
+<summary><strong>JSON Cheats</strong> — 318 entries</summary>
 
 | File | Game |
 |------|------|
@@ -687,10 +687,13 @@ Both:
 | `PPSA23226_01.000.010_61a841ea.json` | Black Myth: Wukong |
 | `PPSA23566_01.005.000_ca702f7d.json` | EA Sports UFC 6 |
 | `PPSA23767_01.000.008_89d0245e.json` | Bionic Bay |
+| `PPSA23805_01.000.001_a23b6178.json` | MACROSS -Shooting Insight- |
 | `PPSA23885_01.000.000_6d656a04.json` | Little Big Adventure – Twinsen’s Quest |
+| `PPSA24096_01.015.000_5442556e.json` | Cronos: The New Dawn |
 | `PPSA24152_01.000.000_5d92b0a4.json` | Potionomics: Masterwork Edition |
 | `PPSA24280_01.000.000_da221bfd.json` | RUSHING BEAT X: Return Of Brawl Brothers |
 | `PPSA24326_01.002.000_1edcb5d4.json` | The Legend of Heroes: Trails through Daybreak II |
+| `PPSA24488_01.011.000_af720784.json` | Yet Another Zombie Survivors |
 | `PPSA24558_01.001.000_eceeb6cb.json` | Turok |
 | `PPSA24588_01.100.001_cec5ee5c.json` | The Outer Worlds 2 |
 | `PPSA24701_01.000.011_2b067da7.json` | Digimon Story Time Stranger |

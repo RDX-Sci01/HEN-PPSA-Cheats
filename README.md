@@ -17,11 +17,11 @@ Both:
 
 ## 📋 Cheat Lists
 
-> Last updated: **2027-01-01 03:00 UTC**
+> Last updated: **2027-01-01 04:39 UTC**
 > 📄 [View full list on GitHub Pages](https://rdx-sci01.github.io/HEN-PPSA-Cheats)
 
 <details>
-<summary><strong>MC4 Cheats</strong> — 377 entries</summary>
+<summary><strong>MC4 Cheats</strong> — 376 entries</summary>
 
 | File | Game |
 |------|------|
@@ -341,7 +341,6 @@ Both:
 | `PPSA25286_01.000.151_d336ebfa.mc4` | Crimson Desert |
 | `PPSA25286_01.000.568_200aaf9e.mc4` | Crimson Desert |
 | `PPSA25286_01.000.828_69eb1a7c.mc4` | Crimson Desert |
-| `PPSA25286_01.001.000_810ee55f.mc4` | Crimson Desert |
 | `PPSA25381_01.000.000_a473f626.mc4` | Elden Ring Nightreign |
 | `PPSA25468_01.007.000_158f4b79.mc4` | Atelier Yumia: The Alchemist of Memories & the Envisioned Land |
 | `PPSA25468_01.007.000_943ccb0a.mc4` | Atelier Yumia: The Alchemist of Memories & the Envisioned Land |
@@ -477,11 +476,12 @@ Both:
 </details>
 
 <details>
-<summary><strong>JSON Cheats</strong> — 319 entries</summary>
+<summary><strong>JSON Cheats</strong> — 321 entries</summary>
 
 | File | Game |
 |------|------|
 | `PPSA01284_03.000.005_c25bb643.json` | Returnal |
+| `PPSA01285_03.000.005_0d0f137a.json` | Returnal |
 | `PPSA01288_01.014.000_72c53748.json` | Sackboy: A Big Adventure |
 | `PPSA01411_01.015.001_3eac5309.json` | Marvel's Spider-Man: Miles Morales |
 | `PPSA01417_01.013.002_9f37ad8d.json` | Marvel's Spider-Man: Miles Morales |
@@ -703,6 +703,7 @@ Both:
 | `PPSA24884_01.000.002_2db089c9.json` | Starfield |
 | `PPSA24913_01.001.001_5b44320f.json` | Ace Combat 8: Wings of Theve |
 | `PPSA25009_01.008.000_775cdd45.json` | Blue Prince |
+| `PPSA25286_01.000.828_84b4a6b0.json` | Crimson Desert |
 | `PPSA25428_01.007.000_b08ca055.json` | Demon Slayer: Kimetsu no Yaiba: The Hinokami Chronicles 2 |
 | `PPSA25661_01.000.002_67f3e8fd.json` | Deliver At All Costs |
 | `PPSA25717_01.019.000_87314965.json` | End of Abyss |

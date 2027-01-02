@@ -17,7 +17,7 @@ Both:
 
 ## 📋 Cheat Lists
 
-> Last updated: **2027-01-02 01:00 UTC**
+> Last updated: **2027-01-02 03:00 UTC**
 > 📄 [View full list on GitHub Pages](https://rdx-sci01.github.io/HEN-PPSA-Cheats)
 
 <details>
@@ -476,7 +476,7 @@ Both:
 </details>
 
 <details>
-<summary><strong>JSON Cheats</strong> — 321 entries</summary>
+<summary><strong>JSON Cheats</strong> — 327 entries</summary>
 
 | File | Game |
 |------|------|
@@ -511,6 +511,7 @@ Both:
 | `PPSA02527_01.000.005_4e45c155.json` | Kitaria Fables |
 | `PPSA02530_01.200.000_8c12c9bf.json` | Pragmata |
 | `PPSA02721_01.000.000_7e43e7f3.json` | Neptunia ReVerse |
+| `PPSA02745_01.000.004_67bc88fc.json` | Tales of Arise |
 | `PPSA02774_01.002.000_9b5a192c.json` | XIII |
 | `PPSA02787_01.000.004_06a8a4ad.json` | Monster Boy and the Cursed Kingdom |
 | `PPSA02801_01.000.003_a0ad9613.json` | New Joe & Mac: Caveman Ninja |
@@ -540,6 +541,7 @@ Both:
 | `PPSA04294_01.000.000_1c781cd3.json` | Enter Digiton: Heart of Corruption |
 | `PPSA04609_01.018.001_b6a89dc9.json` | Elden Ring |
 | `PPSA04609_01.018.001_d31c15c2.json` | Elden Ring |
+| `PPSA04650_02.000.000_5319d16b.json` | The House of The Dead: Remake |
 | `PPSA04914_01.000.000_f385ba5c.json` | Demoniaca: Everlasting Night |
 | `PPSA04921_01.000.009_f57fa160.json` | In Sound Mind |
 | `PPSA04930_01.048.000_783b0745.json` | SnowRunner |
@@ -569,6 +571,7 @@ Both:
 | `PPSA07587_01.013.000_e982e745.json` | Sea of Stars |
 | `PPSA07642_02.002.000_aaaedc4c.json` | The Last of Us: Part I |
 | `PPSA07817_01.000.002_04fe74c8.json` | Shadow Warrior 3: Definitive Edition |
+| `PPSA07862_01.030.020_ebfbc8d8.json` | Monster Hunter Wilds |
 | `PPSA08045_01.004.000_a8e14df3.json` | The Knight Witch |
 | `PPSA08102_01.000.000_1f5c7b53.json` | Outer Wilds |
 | `PPSA08135_01.000.008_1249fa66.json` | Alone in the Dark |
@@ -700,6 +703,7 @@ Both:
 | `PPSA24558_01.001.000_eceeb6cb.json` | Turok |
 | `PPSA24588_01.100.001_cec5ee5c.json` | The Outer Worlds 2 |
 | `PPSA24701_01.000.011_2b067da7.json` | Digimon Story Time Stranger |
+| `PPSA24701_01.000.011_b2b8c3b5.json` | Digimon Story Time Stranger |
 | `PPSA24884_01.000.002_2db089c9.json` | Starfield |
 | `PPSA24913_01.001.001_5b44320f.json` | Ace Combat 8: Wings of Theve |
 | `PPSA25009_01.008.000_775cdd45.json` | Blue Prince |
@@ -719,6 +723,7 @@ Both:
 | `PPSA26358_01.000.000_a9444b18.json` | Lost Soul Aside™ |
 | `PPSA26528_01.000.028_c385a8fb.json` | Code Violet |
 | `PPSA26578_02.002.002_b964eb0f.json` | MOUSE: P.I. For Hire |
+| `PPSA26873_01.000.002_d687f1f4.json` | Monster Hunter Stories 3: Twisted Reflection |
 | `PPSA26893_01.400.000_463a6a06.json` | SpongeBob SquarePants: Titans of the Tide |
 | `PPSA26917_01.006.002_49b4374f.json` | Mandragora: Whispers of the Witch Tree |
 | `PPSA27366_01.000.025_f40eea09.json` | AI Limit |
@@ -800,6 +805,7 @@ Both:
 | `PPSA38500_01.002.001_784251f4.json` | Grand Theft Auto VI |
 | `PPSA38500_01.003.002_0ccf69a2.json` | Grand Theft Auto VI |
 | `PPSA93339_01.000.000_4d3f1b37.json` | The Legend of Zelda: Ocarina of Time |
+| `PPSA98200_01.108.000_f3b2fc51.json` | God of War: Ascension |
 | `PPSA99025_01.000.000_40fd0ea7.json` | The Legend of Zelda: Ocarina of Time |
 
 </details>
